@@ -10,7 +10,6 @@ import { SkillsSection } from '../components/SkillsSection';
 import { WorksSection } from '../components/WorksSection';
 import { TestimonialsSection } from '../components/TestimonialsSection';
 import { ContactSection } from '../components/ContactSection';
-import { FaviconManager } from '../components/head';
 
 import { createRoot } from "react-dom/client";
 // import App from "./frontend/src/pages/index.tsx";
@@ -50,7 +49,6 @@ export default function App() {
 
   return (
     <div className="memory-portfolio">
-      <FaviconManager />
       <MemoryBasin>
         <AboutSection />
         <WorksSection works={sharedWorks} setWorks={setSharedWorks} />
