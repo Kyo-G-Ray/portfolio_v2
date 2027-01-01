@@ -195,7 +195,18 @@
   .card-copy p{margin:0}
 }
 
-#testimonials .card-copy{width:100%;max-width:42rem;margin-inline:auto}
-#testimonials .card-copy h2{font-size:clamp(1.12rem,2.6vw,2.5rem);text-wrap:balance;line-break:strict}
-#testimonials .card-controls{justify-content:center}
+#testimonials .card-copy{
+  box-sizing:border-box;width:100%;max-width:none;margin-inline:auto;
+  padding-inline:clamp(.25rem,1.2%,.65rem)
+}
+#testimonials .card-copy h2{font-size:clamp(1.12rem,2.6vw,2.5rem)}
+.card-controls{justify-content:center}
 .track-link{white-space:nowrap}
+
+.chapter-body :is(h2,h3,p,li,small){
+  line-break:strict;
+  word-break:auto-phrase;
+  overflow-wrap:break-word;
+}
+.chapter-body :is(h2,h3){text-wrap:balance}
+.chapter-body p{text-wrap:pretty}
