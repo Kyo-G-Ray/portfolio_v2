@@ -18,9 +18,7 @@ export function PricingSection() {
         'MVP開発（1-2ヶ月）',
         'レスポンシブデザイン',
         '基本的なSEO対策',
-        'モバイル対応',
         '1ヶ月間の無償サポート',
-        'ソースコード提供',
         '基本的なデプロイ設定'
       ],
       deliverables: [
@@ -81,7 +79,6 @@ export function PricingSection() {
         'マイクロサービス設計',
         'パフォーマンス監視',
         '技術コンサルティング',
-        'チーム教育・研修'
       ]
     }
   ];
@@ -90,22 +87,22 @@ export function PricingSection() {
     {
       title: '技術コンサルティング',
       price: '¥50,000/日',
-      description: '技術選定、アーキテクチャ設計、コードレビューなど'
+      description: '技術選定、アーキテクチャ設計など'
     },
     {
       title: '保守・運用サポート',
       price: '¥100,000/月',
-      description: 'システム監視、バグ修正、機能追加、パフォーマンス改善'
+      description: 'システム監視、バグ修正'
     },
     {
       title: 'チーム開発サポート',
       price: '¥200,000/月',
-      description: 'チームリード、メンタリング、開発プロセス改善'
+      description: 'チームリード、開発プロセス改善'
     },
     {
       title: '緊急対応・障害復旧',
       price: '¥100,000/件',
-      description: '24時間以内の緊急対応、システム復旧作業'
+      description: '緊急対応、システム復旧作業'
     }
   ];
 
@@ -114,7 +111,7 @@ export function PricingSection() {
       <div className="container mx-auto max-w-7xl px-6">
         <SectionTitle
           title="Pricing Plans"
-          subtitle="プロジェクトの規模と要件に応じた柔軟な料金体系"
+          subtitle="プロジェクト規模に応じた料金体系"
           style="diagonal"
           position="center"
           accent="purple"
@@ -247,7 +244,7 @@ export function PricingSection() {
               </div>
               <div className="flex items-center gap-3">
                 <Check className="w-5 h-5 text-emerald-400" />
-                <span>銀行振込・PayPal対応</span>
+                <span>銀行振込対応</span>
               </div>
               <div className="flex items-center gap-3">
                 <Check className="w-5 h-5 text-emerald-400" />
@@ -265,7 +262,7 @@ export function PricingSection() {
             <div className="space-y-3 text-gray-300">
               <div className="flex items-center gap-3">
                 <div className="w-6 h-6 bg-cyan-400 rounded-full flex items-center justify-center text-black text-sm font-bold">1</div>
-                <span>要件ヒアリング・見積り</span>
+                <span>ヒアリング・見積</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-6 h-6 bg-cyan-400 rounded-full flex items-center justify-center text-black text-sm font-bold">2</div>
@@ -273,7 +270,7 @@ export function PricingSection() {
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-6 h-6 bg-cyan-400 rounded-full flex items-center justify-center text-black text-sm font-bold">3</div>
-                <span>アジャイル開発・定期報告</span>
+                <span>開発定期報告</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-6 h-6 bg-cyan-400 rounded-full flex items-center justify-center text-black text-sm font-bold">4</div>
